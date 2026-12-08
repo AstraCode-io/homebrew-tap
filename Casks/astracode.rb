@@ -1,6 +1,6 @@
 cask "astracode" do
-  version "1.126.08002"
-  sha256 "0a5930b3929bd33cf092870f8daf6e692094e88e0492ab3ae375616d1ff37d23"
+  version "1.126.08224"
+  sha256 "4602b6ae0eb5530ac7f2906bf7aa63d76665cefc4e2b2379e505473b64a1382a"
 
   url "https://astracode.io/downloads/AstraCode-darwin.zip"
   name "AstraCode"

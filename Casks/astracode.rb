@@ -1,8 +1,11 @@
 cask "astracode" do
-  version "1.126.08224"
-  sha256 "4602b6ae0eb5530ac7f2906bf7aa63d76665cefc4e2b2379e505473b64a1382a"
+  arch intel: "-x64"
 
-  url "https://astracode.io/downloads/AstraCode-darwin.zip"
+  version "1.126.08224"
+  sha256 arm:   "4602b6ae0eb5530ac7f2906bf7aa63d76665cefc4e2b2379e505473b64a1382a",
+         intel: "17c8ca167647e115850baf6b90ac35f9ace0b8e98129b9cca927dc17a13be459"
+
+  url "https://astracode.io/downloads/AstraCode-darwin#{arch}.zip"
   name "AstraCode"
   desc "AI code editor"
   homepage "https://astracode.io/"

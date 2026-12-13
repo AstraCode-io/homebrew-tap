@@ -3,7 +3,7 @@
 class AstracodeAgent < Formula
   desc "AstraCode's coding agent, headless: run one task from a shell, CI job or script"
   homepage "https://astracode.io"
-  version "0.6.2"
+  version "0.6.3"
 
   livecheck do
     url "https://astracode.io/downloads/cli/latest"
@@ -12,23 +12,23 @@ class AstracodeAgent < Formula
 
   on_macos do
     on_arm do
-      url "https://astracode.io/downloads/cli/0.6.2/astracode-agent-0.6.2-darwin-arm64.tar.gz"
-      sha256 "8efaf8da99595aaf59adfc1b1555765b2262126e797b2f71710066486b5139e4"
+      url "https://astracode.io/downloads/cli/0.6.3/astracode-agent-0.6.3-darwin-arm64.tar.gz"
+      sha256 "99ecafd81fbc5e357c7926b48aa3db42c80e85c07f5cd4d5b6e79bf60943540e"
     end
     on_intel do
-      url "https://astracode.io/downloads/cli/0.6.2/astracode-agent-0.6.2-darwin-x64.tar.gz"
-      sha256 "b57cc5602e45b09c3034c8d6f345386eb8af17ce6660d38c2fcc1534f1acef02"
+      url "https://astracode.io/downloads/cli/0.6.3/astracode-agent-0.6.3-darwin-x64.tar.gz"
+      sha256 "b4321337ee39d67e13f774b6414ae0db44d3fa16a00639f056a18589ef13a270"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://astracode.io/downloads/cli/0.6.2/astracode-agent-0.6.2-linux-arm64.tar.gz"
-      sha256 "7e9e81353a1b33e46ca5110833163388cf8feca9adfdeefdbc3d5e2491181914"
+      url "https://astracode.io/downloads/cli/0.6.3/astracode-agent-0.6.3-linux-arm64.tar.gz"
+      sha256 "ea97bf72353a24958abdc672a1875646c8c97147d4cec5ec5952f38992fc8371"
     end
     on_intel do
-      url "https://astracode.io/downloads/cli/0.6.2/astracode-agent-0.6.2-linux-x64.tar.gz"
-      sha256 "f8f1e308f7684dbbfad446ccae5af26ba2c8a3168fae83f3b50dfa0e71096688"
+      url "https://astracode.io/downloads/cli/0.6.3/astracode-agent-0.6.3-linux-x64.tar.gz"
+      sha256 "46f5bfed0ad57761156eb22cd41be4a26abdf7408cf52a99a54140c1e38494be"
     end
   end
 

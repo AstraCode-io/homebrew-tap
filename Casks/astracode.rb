@@ -1,9 +1,9 @@
 cask "astracode" do
   arch intel: "-x64"
 
-  version "1.126.08224"
-  sha256 arm:   "4602b6ae0eb5530ac7f2906bf7aa63d76665cefc4e2b2379e505473b64a1382a",
-         intel: "17c8ca167647e115850baf6b90ac35f9ace0b8e98129b9cca927dc17a13be459"
+  version "1.126.08466"
+  sha256 arm:   "a960ef2ebe141c5de492f093bf2641f716f3f918a1c19f417849bc769d571c84",
+         intel: "c8b37603331dc3ec35621fb97eac9d11965af08d7453cf6a2c791286d632d605"
 
   url "https://astracode.io/downloads/AstraCode-darwin#{arch}.zip"
   name "AstraCode"
